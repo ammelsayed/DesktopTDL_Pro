@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="DesktopTDL webfiles">
+<title>DesktopTDL</title>
+<link rel="icon" href="./assets/logo.png">
+<link rel="stylesheet" href="styles/main.css">
+<link rel="stylesheet" href="styles/settings_page.css">
+<link rel="stylesheet" href="styles/todo_page.css">
+</head>
+
+<body>
+<main>
+
+<div class="sidebar">
+    <div class="logo">
+        <!-- <img src="assets/logo.png"> -->
+        <p class="Desktop">Desktop</p>
+        <p class="TDL">TDL</p>
+    </div>
+    <button data-target="todo-page" id="btn-todo">To Do List</button>
+    <button data-target="plans-page" id="btn-splans">Plans</button>
+    <button data-target="history-page" id="btn-history">History</button>
+    <button data-target="settings-page" id="btn-settings">Settings</button>
+</div>
+
+<div class="main-page">
+
+<!-- To Do List Page -->
+<div id="todo-page">
+    <div class="page-title">
+        <p id="date-label">Loading date...</p>
+    </div>
+
+    <div class="controls">
+        <div class="label muted">Write your TDL below:</div>
+        <button id="clear-btn">Clear</button>
+    </div>
+
+    <textarea id="tdl" placeholder="Write tasks, one per line..."></textarea>
+
+    <div class="buttons">
+        <button id="reset-desktop">Remove from Desktop</button>
+        <button id="save-desktop">Add to Desktop</button>
+    </div>
+</div>
+
+<!-- Plans Page -->
+<div id="plans-page">
+
+    <div class="page-title">
+        <p>Plans</p>
+    </div>
+
+    <div class="header">
+    <select id="month-select"></select>
+    <select id="year-select"></select>
+    <div></div>
+    </div>
+
+    <div class="calendar">
+    <div class="weekdays" id="weekdays"></div>
+    <div class="calendar-grid" id="calendar-grid"></div>
+    </div>
+</div>
+
+<!-- Settings Page -->
+<div id="settings-page">
+
+    <div class="page-title">
+        <p>Settings</p>
+    </div>
+
+    <div id="settings-grid">
+
+    <div class="field-browser">
+        <label for="wallpaper-path">Desktop Wallpaper Path:</label>
+        <div class="file-browser">
+            <input id="wallpaper-path" type="text">
+            <button class="btn" id="change-wallpaper">Change Wallpaper</button>
+        </div>
+    </div>
+
+    <div class="field">
+        <label for="language-select">Language</label>
+        <select id="language-select"></select>
+    </div>
+
+    <div class="field">
+        <label for="appearance-select">Appearance Mode</label>
+        <select id="appearance-select"><option>Light</option><option>Dark</option><option>System</option></select>
+    </div>
+
+    <div class="field">
+        <label for="scaling-select">UI Scaling</label>
+        <select id="scaling-select">
+        <option>80%</option><option>85%</option><option>90%</option><option>95%</option>
+        <option>100%</option><option>105%</option><option>110%</option><option>115%</option><option>120%</option>
+        </select>
+    </div>
+
+    <div class="field">
+        <label for="theme-select">Theme</label>
+        <select id="theme-select"></select>
+    </div>
+
+    <div class="field">
+        <label for="textbox-fontsize">App Textbox Font Size</label>
+        <input id="textbox-fontsize" type="number" min="8" max="72" />
+    </div>
+
+    <div class="field">
+        <label for="font-select">Font</label>
+        <select id="font-select"></select>
+    </div>
+
+    <div class="field">
+        <label for="font-size">Font Size</label>
+        <input id="font-size" type="number" />
+    </div>
+
+    <div class="field">
+        <label for="line-spacing">Line Spacing</label>
+        <input id="line-spacing" type="number" step="0.1" />
+    </div>
+
+    <div class="field">
+        <label for="font-weight">Font Weight</label>
+        <input id="font-weight" type="number" />
+    </div>
+
+    <div class="field">
+        <label for="position-select">Position</label>
+        <select id="position-select">
+        <option>Top Right</option><option>Top Left</option><option>Bottom Right</option><option>Bottom Left</option><option>Center</option>
+        </select>
+    </div>
+
+    <div class="field">
+        <label for="text-color-choose">Text Color</label>
+        <input type="color" id="text-color-choose">
+    </div>
+
+    <div class="field">
+        <label for="box-color-choose">Box Color</label>
+        <input type="color" id="box-color-choose">
+    </div>
+
+    <div class="field">
+        <label for="text-padding">Text Padding</label>
+        <input id="text-padding" type="number" />
+    </div>
+
+    <div class="field">
+        <label for="box-padding">Box Padding</label>
+        <input id="box-padding" type="number" />
+    </div>
+
+    <div class="field">
+        <label for="wrap-length">Wrap Length</label>
+        <input id="wrap-length" type="number" />
+    </div>
+
+    <div class="field">
+        <label for="check-updates">Current Version: v1.0.7</label>
+        <button class="btn" id="check-updates">Check For Updates</button>   
+    </div>
+
+    <div class="field">
+        <button class="btn" id="reset-settings">Reset Settings</button>
+    </div>
+
+    </div>
+
+</div>
+
+<!-- History Page -->
+<div id="history-page">
+    <h1>History</h1>
+    <div class="muted small" id="history-size">History file size: 0 bytes</div>
+
+    <!-- <textarea id="history-text" class="history-text" readonly></textarea>
+
+    <div style="margin-top:8px;">
+    <button class="btn" id="delete-history">Delete History</button>
+    </div> -->
+</div>
+
+</div>
+</main>
+
+<div class="background-animation">
+<div class="layer1"></div>
+<div class="layer2"></div>
+<div class="layer3"></div>
+<div class="layer4"></div>
+<div class="layer5"></div>
+<link rel="stylesheet" href="additional/stars.css">
+</div>
+
+<script src="js_scripts/pages.js"></script>
+<script src="js_scripts/plans_page.js"></script>
+<!-- <script src="js_scripts/script.js"></script> -->
+</body>
+</html>

@@ -1,0 +1,1 @@
+python -m nuitka --standalone --onefile --windows-console-mode=disable --windows-icon-from-ico=../../webfiles/assets/logo.png --show-progress --remove-output ../../main.py

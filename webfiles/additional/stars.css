@@ -1,0 +1,120 @@
+.background-animation .layer1 {
+  position: fixed;
+  z-index: -1;
+  width: 1px;
+  height: 1px;
+  left: 0;
+  bottom: 0;
+  border-radius: 50%;
+  box-shadow: 24vw -79vh 0 white , 2vw -37vh 0 white , 37vw -76vh 0 white , 37vw -78vh 0 white , 31vw -28vh 0 white , 28vw -26vh 0 white , 95vw -32vh 0 white , 10vw -92vh 0 white , 35vw -62vh 0 white , 57vw -7vh 0 white , 56vw -38vh 0 white , 54vw -17vh 0 white , 24vw -54vh 0 white , 64vw -100vh 0 white , 35vw -17vh 0 white , 57vw -78vh 0 white , 68vw -5vh 0 white , 40vw -93vh 0 white , 63vw -56vh 0 white , 51vw -38vh 0 white , 33vw -87vh 0 white , 97vw -98vh 0 white , 24vw -44vh 0 white , 27vw -86vh 0 white , 52vw -92vh 0 white , 19vw -81vh 0 white , 2vw -25vh 0 white , 81vw -42vh 0 white , 10vw -16vh 0 white , 37vw -1vh 0 white , 62vw -32vh 0 white , 63vw -53vh 0 white , 63vw -12vh 0 white , 66vw -94vh 0 white , 90vw -68vh 0 white , 55vw -9vh 0 white , 71vw -16vh 0 white , 74vw -58vh 0 white , 11vw -42vh 0 white , 81vw -26vh 0 white , 68vw -22vh 0 white , 10vw -76vh 0 white , 66vw -50vh 0 white , 6vw -50vh 0 white , 72vw -75vh 0 white , 64vw -96vh 0 white , 21vw -50vh 0 white , 16vw -32vh 0 white , 12vw -27vh 0 white , 55vw -39vh 0 white , 10vw -38vh 0 white , 99vw -58vh 0 white , 44vw -84vh 0 white , 26vw -63vh 0 white , 87vw -84vh 0 white , 25vw -28vh 0 white , 87vw -27vh 0 white , 65vw -22vh 0 white , 76vw -91vh 0 white , 54vw -9vh 0 white , 56vw -92vh 0 white , 98vw -48vh 0 white , 97vw -90vh 0 white , 73vw -21vh 0 white , 48vw -58vh 0 white , 2vw -77vh 0 white , 30vw -53vh 0 white , 37vw -62vh 0 white , 32vw -13vh 0 white , 98vw -81vh 0 white , 21vw -65vh 0 white , 95vw -89vh 0 white , 67vw -81vh 0 white , 89vw -40vh 0 white , 45vw -85vh 0 white , 87vw -93vh 0 white , 58vw -71vh 0 white , 79vw -80vh 0 white , 50vw -25vh 0 white , 24vw -48vh 0 white , 92vw -9vh 0 white , 24vw -31vh 0 white , 86vw -98vh 0 white , 41vw -70vh 0 white , 33vw -58vh 0 white , 58vw -35vh 0 white , 50vw -35vh 0 white , 12vw -72vh 0 white , 59vw -24vh 0 white , 100vw -11vh 0 white , 36vw -75vh 0 white , 86vw -23vh 0 white , 26vw -99vh 0 white , 86vw -53vh 0 white , 12vw -11vh 0 white , 8vw -37vh 0 white , 38vw -69vh 0 white , 94vw -71vh 0 white , 63vw -94vh 0 white , 92vw -53vh 0 white , 83vw -14vh 0 white , 62vw -81vh 0 white , 100vw -74vh 0 white , 25vw -55vh 0 white , 44vw -84vh 0 white , 13vw -51vh 0 white , 59vw -33vh 0 white , 27vw -96vh 0 white , 19vw -79vh 0 white , 62vw -56vh 0 white , 29vw -47vh 0 white , 76vw -10vh 0 white , 47vw -78vh 0 white , 12vw -98vh 0 white , 15vw -62vh 0 white , 39vw -61vh 0 white , 86vw -60vh 0 white , 86vw -31vh 0 white , 92vw -32vh 0 white , 43vw -27vh 0 white , 61vw -85vh 0 white , 58vw -3vh 0 white , 43vw -98vh 0 white , 37vw -52vh 0 white , 30vw -16vh 0 white , 32vw -27vh 0 white , 27vw -32vh 0 white , 43vw -87vh 0 white , 55vw -73vh 0 white , 86vw -95vh 0 white , 95vw -39vh 0 white , 14vw -53vh 0 white , 99vw -93vh 0 white , 51vw -67vh 0 white , 55vw -43vh 0 white , 96vw -50vh 0 white , 38vw -39vh 0 white , 8vw -64vh 0 white , 44vw -23vh 0 white , 51vw -81vh 0 white , 6vw -89vh 0 white , 22vw -52vh 0 white , 27vw -12vh 0 white , 51vw -91vh 0 white , 2vw -62vh 0 white , 24vw -12vh 0 white , 62vw -17vh 0 white , 97vw -81vh 0 white , 52vw -53vh 0 white , 17vw -43vh 0 white , 54vw -90vh 0 white , 8vw -34vh 0 white , 15vw -15vh 0 white , 8vw -24vh 0 white , 90vw -33vh 0 white , 50vw -71vh 0 white , 64vw -47vh 0 white , 81vw -48vh 0 white , 21vw -67vh 0 white , 56vw -39vh 0 white , 30vw -64vh 0 white , 22vw -81vh 0 white , 16vw -92vh 0 white , 15vw -92vh 0 white , 83vw -49vh 0 white , 94vw -73vh 0 white , 37vw -34vh 0 white , 47vw -11vh 0 white , 60vw -75vh 0 white , 28vw -93vh 0 white , 38vw -80vh 0 white , 90vw -6vh 0 white , 14vw -25vh 0 white , 18vw -94vh 0 white , 17vw -23vh 0 white , 58vw -88vh 0 white , 33vw -8vh 0 white , 64vw -81vh 0 white , 58vw -96vh 0 white , 36vw -54vh 0 white , 53vw -91vh 0 white , 40vw -20vh 0 white , 71vw -34vh 0 white , 11vw -81vh 0 white , 29vw -62vh 0 white , 7vw -22vh 0 white , 61vw -19vh 0 white , 72vw -35vh 0 white , 77vw -7vh 0 white , 18vw -82vh 0 white , 82vw -41vh 0 white , 33vw -48vh 0 white , 45vw -20vh 0 white , 74vw -94vh 0 white , 61vw -39vh 0 white , 52vw -70vh 0 white , 9vw -86vh 0 white , 43vw -49vh 0 white , 47vw -46vh 0 white , 44vw -6vh 0 white , 69vw -35vh 0 white , 67vw -24vh 0 white , 77vw -5vh 0 white , 80vw -100vh 0 white , 9vw -16vh 0 white , 91vw -53vh 0 white , 90vw -64vh 0 white , 59vw -16vh 0 white , 21vw -86vh 0 white , 31vw -84vh 0 white , 60vw -4vh 0 white , 41vw -78vh 0 white , 25vw -82vh 0 white , 59vw -54vh 0 white , 21vw -77vh 0 white , 25vw -99vh 0 white , 81vw -79vh 0 white , 17vw -100vh 0 white , 14vw -81vh 0 white , 36vw -45vh 0 white , 57vw -71vh 0 white , 46vw -58vh 0 white , 58vw -75vh 0 white , 17vw -26vh 0 white , 99vw -13vh 0 white , 18vw -73vh 0 white , 32vw -96vh 0 white , 11vw -87vh 0 white , 88vw -82vh 0 white , 22vw -43vh 0 white , 65vw -15vh 0 white , 71vw -41vh 0 white , 36vw -86vh 0 white , 23vw -39vh 0 white , 54vw -67vh 0 white , 4vw -68vh 0 white , 28vw -88vh 0 white , 66vw -10vh 0 white , 11vw -57vh 0 white , 26vw -100vh 0 white , 41vw -31vh 0 white , 19vw -50vh 0 white , 48vw -88vh 0 white , 87vw -9vh 0 white , 59vw -34vh 0 white , 90vw -91vh 0 white , 99vw -66vh 0 white , 84vw -78vh 0 white , 11vw -51vh 0 white , 11vw -87vh 0 white , 30vw -34vh 0 white , 55vw -7vh 0 white , 75vw -55vh 0 white , 85vw -14vh 0 white , 58vw -94vh 0 white , 54vw -44vh 0 white , 15vw -77vh 0 white , 61vw -52vh 0 white , 92vw -92vh 0 white , 81vw -47vh 0 white , 97vw -66vh 0 white , 39vw -34vh 0 white , 94vw -85vh 0 white , 68vw -55vh 0 white , 16vw -34vh 0 white , 64vw -42vh 0 white , 69vw -50vh 0 white , 86vw -48vh 0 white , 37vw -39vh 0 white , 74vw -46vh 0 white , 30vw -20vh 0 white , 79vw -67vh 0 white , 77vw -39vh 0 white , 92vw -69vh 0 white , 80vw -81vh 0 white , 16vw -72vh 0 white , 59vw -51vh 0 white , 31vw -90vh 0 white , 73vw -93vh 0 white , 83vw -94vh 0 white , 47vw -30vh 0 white , 19vw -21vh 0 white , 75vw -44vh 0 white , 68vw -78vh 0 white , 7vw -88vh 0 white , 81vw -24vh 0 white , 12vw -68vh 0 white , 57vw -68vh 0 white , 48vw -4vh 0 white , 2vw -55vh 0 white , 6vw -47vh 0 white , 36vw -62vh 0 white , 55vw -59vh 0 white , 16vw -97vh 0 white , 77vw -71vh 0 white , 96vw -35vh 0 white , 36vw -20vh 0 white , 44vw -62vh 0 white , 37vw -95vh 0 white , 72vw -20vh 0 white , 13vw -68vh 0 white , 40vw -92vh 0 white , 97vw -89vh 0 white , 21vw -90vh 0 white , 99vw -45vh 0 white , 51vw -6vh 0 white , 50vw -98vh 0 white , 17vw -37vh 0 white , 19vw -39vh 0 white , 33vw -14vh 0 white , 94vw -93vh 0 white , 96vw -92vh 0 white , 29vw -23vh 0 white , 6vw -22vh 0 white , 50vw -97vh 0 white , 8vw -3vh 0 white , 13vw -91vh 0 white , 49vw -54vh 0 white , 26vw -98vh 0 white , 45vw -75vh 0 white , 2vw -6vh 0 white , 33vw -89vh 0 white , 40vw -79vh 0 white , 85vw -35vh 0 white , 60vw -70vh 0 white , 20vw -74vh 0 white , 7vw -11vh 0 white , 45vw -42vh 0 white , 17vw -3vh 0 white , 70vw -98vh 0 white , 41vw -24vh 0 white , 88vw -69vh 0 white , 58vw -70vh 0 white , 54vw -95vh 0 white , 12vw -56vh 0 white , 37vw -53vh 0 white , 79vw -41vh 0 white , 6vw -34vh 0 white , 39vw -86vh 0 white , 56vw -8vh 0 white , 71vw -43vh 0 white , 87vw -8vh 0 white , 12vw -85vh 0 white , 3vw -30vh 0 white , 5vw -100vh 0 white , 87vw -59vh 0 white , 78vw -72vh 0 white , 5vw -86vh 0 white , 37vw -95vh 0 white , 8vw -84vh 0 white , 22vw -27vh 0 white , 71vw -46vh 0 white , 44vw -75vh 0 white , 38vw -41vh 0 white , 36vw -58vh 0 white , 8vw -67vh 0 white , 69vw -60vh 0 white , 5vw -7vh 0 white , 94vw -84vh 0 white , 38vw -44vh 0 white , 5vw -6vh 0 white , 89vw -79vh 0 white , 15vw -85vh 0 white , 76vw -91vh 0 white , 39vw -1vh 0 white , 72vw -41vh 0 white , 10vw -8vh 0 white , 54vw -32vh 0 white , 60vw -54vh 0 white , 69vw -21vh 0 white , 99vw -15vh 0 white , 55vw -9vh 0 white , 18vw -73vh 0 white , 44vw -53vh 0 white , 96vw -30vh 0 white , 80vw -77vh 0 white , 99vw -18vh 0 white , 27vw -39vh 0 white , 45vw -28vh 0 white , 58vw -36vh 0 white , 62vw -44vh 0 white , 63vw -43vh 0 white , 84vw -57vh 0 white , 88vw -93vh 0 white , 18vw -92vh 0 white , 58vw -29vh 0 white , 26vw -85vh 0 white , 80vw -48vh 0 white , 95vw -59vh 0 white , 7vw -56vh 0 white , 91vw -50vh 0 white , 25vw -45vh 0 white , 66vw -52vh 0 white , 35vw -55vh 0 white , 63vw -39vh 0 white , 43vw -11vh 0 white , 82vw -16vh 0 white , 3vw -80vh 0 white , 71vw -85vh 0 white , 67vw -78vh 0 white , 55vw -28vh 0 white , 6vw -40vh 0 white , 93vw -19vh 0 white , 69vw -59vh 0 white , 23vw -21vh 0 white , 87vw -67vh 0 white , 72vw -23vh 0 white , 30vw -20vh 0 white , 42vw -76vh 0 white , 44vw -18vh 0 white , 88vw -64vh 0 white , 37vw -51vh 0 white , 55vw -18vh 0 white , 95vw -49vh 0 white , 31vw -64vh 0 white , 96vw -53vh 0 white , 87vw -81vh 0 white , 43vw -43vh 0 white , 33vw -25vh 0 white , 5vw -37vh 0 white , 6vw -14vh 0 white , 60vw -28vh 0 white , 91vw -56vh 0 white , 67vw -60vh 0 white , 49vw -64vh 0 white , 99vw -63vh 0 white , 12vw -89vh 0 white , 1vw -53vh 0 white , 16vw -52vh 0 white , 11vw -60vh 0 white , 44vw -49vh 0 white , 8vw -16vh 0 white , 65vw -52vh 0 white , 69vw -69vh 0 white , 13vw -46vh 0 white , 69vw -53vh 0 white , 79vw -29vh 0 white , 44vw -7vh 0 white , 65vw -30vh 0 white , 92vw -22vh 0 white , 44vw -97vh 0 white , 91vw -64vh 0 white , 86vw -100vh 0 white , 6vw -99vh 0 white , 37vw -15vh 0 white , 58vw -55vh 0 white , 28vw -18vh 0 white , 68vw -20vh 0 white , 83vw -67vh 0 white , 29vw -75vh 0 white , 34vw -84vh 0 white , 33vw -28vh 0 white , 36vw -84vh 0 white , 28vw -16vh 0 white , 94vw -51vh 0 white , 89vw -3vh 0 white , 79vw -4vh 0 white , 17vw -14vh 0 white , 51vw -1vh 0 white , 58vw -55vh 0 white , 5vw -24vh 0 white , 84vw -45vh 0 white , 17vw -67vh 0 white , 74vw -40vh 0 white , 14vw -39vh 0 white , 67vw -32vh 0 white , 77vw -2vh 0 white , 1vw -55vh 0 white , 19vw -89vh 0 white , 31vw -20vh 0 white , 25vw -55vh 0 white , 53vw -10vh 0 white , 73vw -59vh 0 white , 70vw -100vh 0 white , 94vw -24vh 0 white , 24vw -73vh 0 white , 70vw -99vh 0 white , 76vw -23vh 0 white , 52vw -84vh 0 white , 66vw -52vh 0 white , 5vw -91vh 0 white , 51vw -61vh 0 white , 82vw -73vh 0 white , 9vw -91vh 0 white , 62vw -73vh 0 white , 97vw -51vh 0 white , 98vw -32vh 0 white , 57vw -40vh 0 white , 4vw -90vh 0 white , 97vw -67vh 0 white , 87vw -98vh 0 white , 94vw -91vh 0 white , 33vw -30vh 0 white , 63vw -72vh 0 white , 22vw -4vh 0 white , 73vw -97vh 0 white , 73vw -59vh 0 white , 43vw -2vh 0 white , 62vw -51vh 0 white , 33vw -21vh 0 white;
+  animation: moveUp 200s linear infinite;
+}
+
+.background-animation .layer1::after {
+  content: "";
+  position: inherit;
+  width: inherit;
+  height: inherit;
+  left: inherit;
+  bottom: 100vh;
+  border-radius: inherit;
+  box-shadow: inherit;
+}
+
+.background-animation .layer2 {
+  position: fixed;
+  z-index: -1;
+  width: 2px;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  border-radius: 50%;
+  box-shadow: 24vw -43vh 0 white , 11vw -76vh 0 white , 40vw -23vh 0 white , 93vw -34vh 0 white , 37vw -12vh 0 white , 81vw -69vh 0 white , 40vw -71vh 0 white , 52vw -5vh 0 white , 90vw -4vh 0 white , 26vw -66vh 0 white , 93vw -27vh 0 white , 94vw -45vh 0 white , 30vw -71vh 0 white , 5vw -98vh 0 white , 98vw -79vh 0 white , 71vw -54vh 0 white , 89vw -68vh 0 white , 62vw -20vh 0 white , 16vw -75vh 0 white , 89vw -82vh 0 white , 65vw -58vh 0 white , 67vw -76vh 0 white , 15vw -38vh 0 white , 98vw -74vh 0 white , 33vw -20vh 0 white , 7vw -76vh 0 white , 40vw -95vh 0 white , 38vw -67vh 0 white , 32vw -55vh 0 white , 77vw -53vh 0 white , 59vw -56vh 0 white , 72vw -83vh 0 white , 75vw -64vh 0 white , 86vw -77vh 0 white , 7vw -17vh 0 white , 45vw -85vh 0 white , 21vw -75vh 0 white , 34vw -54vh 0 white , 30vw -72vh 0 white , 37vw -53vh 0 white , 17vw -85vh 0 white , 82vw -86vh 0 white , 32vw -41vh 0 white , 30vw -31vh 0 white , 59vw -32vh 0 white , 6vw -40vh 0 white , 92vw -9vh 0 white , 73vw -35vh 0 white , 9vw -63vh 0 white , 40vw -18vh 0 white , 73vw -53vh 0 white , 10vw -91vh 0 white , 11vw -40vh 0 white , 99vw -42vh 0 white , 10vw -60vh 0 white , 54vw -59vh 0 white , 83vw -66vh 0 white , 23vw -39vh 0 white , 22vw -65vh 0 white , 34vw -35vh 0 white , 68vw -65vh 0 white , 65vw -77vh 0 white , 47vw -66vh 0 white , 20vw -86vh 0 white , 89vw -88vh 0 white , 19vw -68vh 0 white , 36vw -95vh 0 white , 56vw -68vh 0 white , 68vw -52vh 0 white , 28vw -67vh 0 white , 17vw -62vh 0 white , 94vw -59vh 0 white , 1vw -45vh 0 white , 54vw -35vh 0 white , 70vw -31vh 0 white , 87vw -68vh 0 white , 84vw -32vh 0 white , 62vw -42vh 0 white , 55vw -19vh 0 white , 53vw -27vh 0 white , 13vw -29vh 0 white , 88vw -36vh 0 white , 17vw -52vh 0 white , 12vw -45vh 0 white , 43vw -32vh 0 white , 68vw -28vh 0 white , 3vw -16vh 0 white , 40vw -99vh 0 white , 19vw -62vh 0 white , 11vw -64vh 0 white , 69vw -44vh 0 white , 83vw -26vh 0 white , 60vw -43vh 0 white , 46vw -58vh 0 white , 22vw -10vh 0 white , 41vw -80vh 0 white , 11vw -78vh 0 white , 50vw -14vh 0 white , 87vw -50vh 0 white , 78vw -17vh 0 white , 92vw -59vh 0 white , 48vw -87vh 0 white , 97vw -89vh 0 white , 30vw -91vh 0 white , 28vw -93vh 0 white , 3vw -62vh 0 white , 57vw -71vh 0 white , 8vw -8vh 0 white , 75vw -98vh 0 white , 48vw -30vh 0 white , 10vw -40vh 0 white , 17vw -90vh 0 white , 39vw -31vh 0 white , 59vw -54vh 0 white , 47vw -31vh 0 white , 30vw -93vh 0 white , 3vw -21vh 0 white , 96vw -19vh 0 white , 19vw -39vh 0 white , 79vw -63vh 0 white , 20vw -29vh 0 white , 86vw -62vh 0 white , 70vw -19vh 0 white , 5vw -81vh 0 white , 66vw -76vh 0 white , 19vw -27vh 0 white , 4vw -15vh 0 white , 56vw -13vh 0 white , 49vw -52vh 0 white , 87vw -1vh 0 white , 1vw -26vh 0 white , 42vw -41vh 0 white , 74vw -29vh 0 white , 33vw -62vh 0 white , 50vw -53vh 0 white , 38vw -69vh 0 white , 20vw -37vh 0 white , 81vw -8vh 0 white , 51vw -17vh 0 white , 5vw -3vh 0 white , 11vw -26vh 0 white , 22vw -3vh 0 white , 55vw -41vh 0 white , 71vw -39vh 0 white , 49vw -58vh 0 white , 9vw -5vh 0 white , 22vw -55vh 0 white , 40vw -23vh 0 white , 98vw -55vh 0 white , 41vw -61vh 0 white , 32vw -67vh 0 white , 35vw -81vh 0 white , 60vw -72vh 0 white , 56vw -81vh 0 white , 64vw -33vh 0 white , 52vw -53vh 0 white , 56vw -59vh 0 white , 9vw -53vh 0 white , 82vw -82vh 0 white , 72vw -15vh 0 white , 19vw -30vh 0 white , 37vw -56vh 0 white , 94vw -86vh 0 white , 32vw -77vh 0 white , 48vw -87vh 0 white , 71vw -44vh 0 white , 28vw -5vh 0 white , 71vw -34vh 0 white , 46vw -9vh 0 white , 70vw -40vh 0 white , 97vw -56vh 0 white , 24vw -6vh 0 white , 69vw -44vh 0 white , 89vw -14vh 0 white , 79vw -72vh 0 white , 78vw -45vh 0 white , 41vw -19vh 0 white , 48vw -23vh 0 white , 2vw -68vh 0 white , 14vw -30vh 0 white , 83vw -40vh 0 white , 86vw -89vh 0 white , 41vw -84vh 0 white , 80vw -34vh 0 white , 100vw -74vh 0 white , 71vw -80vh 0 white , 36vw -20vh 0 white , 84vw -68vh 0 white , 76vw -50vh 0 white , 100vw -48vh 0 white , 28vw -12vh 0 white , 68vw -94vh 0 white , 74vw -88vh 0 white , 5vw -55vh 0 white , 94vw -2vh 0 white , 40vw -50vh 0 white , 9vw -95vh 0 white , 33vw -49vh 0 white , 39vw -20vh 0 white , 81vw -82vh 0 white , 37vw -91vh 0 white , 41vw -17vh 0 white , 32vw -86vh 0 white , 45vw -81vh 0 white , 15vw -91vh 0 white , 33vw -64vh 0 white , 33vw -68vh 0 white , 69vw -46vh 0 white , 73vw -83vh 0 white , 87vw -100vh 0 white , 66vw -37vh 0 white , 36vw -45vh 0 white , 99vw -62vh 0 white , 48vw -90vh 0 white , 60vw -53vh 0 white , 85vw -48vh 0 white , 70vw -47vh 0 white , 48vw -91vh 0 white , 46vw -67vh 0 white , 30vw -83vh 0 white , 12vw -75vh 0 white , 63vw -71vh 0 white , 40vw -25vh 0 white , 16vw -65vh 0 white , 51vw -2vh 0 white , 98vw -90vh 0 white , 4vw -73vh 0 white , 26vw -11vh 0 white , 100vw -25vh 0 white , 90vw -24vh 0 white , 19vw -62vh 0 white , 65vw -67vh 0 white , 21vw -76vh 0 white , 38vw -84vh 0 white , 40vw -75vh 0 white , 18vw -88vh 0 white , 76vw -42vh 0 white , 5vw -29vh 0 white , 96vw -81vh 0 white , 37vw -28vh 0 white , 77vw -6vh 0 white , 88vw -100vh 0 white , 67vw -16vh 0 white , 76vw -42vh 0 white , 63vw -34vh 0 white , 32vw -3vh 0 white , 19vw -62vh 0 white , 29vw -66vh 0 white , 36vw -50vh 0 white , 13vw -37vh 0 white;
+  animation: moveUp 100s linear infinite;
+}
+
+.background-animation .layer2::after {
+  content: "";
+  position: inherit;
+  width: inherit;
+  height: inherit;
+  left: inherit;
+  bottom: 100vh;
+  border-radius: inherit;
+  box-shadow: inherit;
+}
+
+.background-animation .layer3 {
+  position: fixed;
+  z-index: -1;
+  width: 3px;
+  height: 3px;
+  left: 0;
+  bottom: 0;
+  border-radius: 50%;
+  box-shadow: 83vw -86vh 0 white , 28vw -59vh 0 white , 61vw -15vh 0 white , 67vw -73vh 0 white , 57vw -38vh 0 white , 19vw -86vh 0 white , 13vw -70vh 0 white , 57vw -54vh 0 white , 93vw -55vh 0 white , 89vw -95vh 0 white , 41vw -43vh 0 white , 55vw -50vh 0 white , 23vw -9vh 0 white , 95vw -79vh 0 white , 68vw -31vh 0 white , 5vw -2vh 0 white , 39vw -34vh 0 white , 89vw -41vh 0 white , 74vw -86vh 0 white , 30vw -68vh 0 white , 3vw -64vh 0 white , 33vw -41vh 0 white , 26vw -14vh 0 white , 73vw -60vh 0 white , 17vw -69vh 0 white , 57vw -53vh 0 white , 89vw -90vh 0 white , 71vw -15vh 0 white , 57vw -10vh 0 white , 85vw -23vh 0 white , 88vw -64vh 0 white , 27vw -29vh 0 white , 77vw -46vh 0 white , 86vw -19vh 0 white , 37vw -47vh 0 white , 95vw -34vh 0 white , 23vw -71vh 0 white , 59vw -39vh 0 white , 59vw -90vh 0 white , 6vw -11vh 0 white , 73vw -48vh 0 white , 24vw -14vh 0 white , 32vw -51vh 0 white , 18vw -49vh 0 white , 73vw -69vh 0 white , 52vw -31vh 0 white , 74vw -12vh 0 white , 62vw -89vh 0 white , 22vw -97vh 0 white , 7vw -39vh 0 white , 87vw -59vh 0 white , 65vw -88vh 0 white , 69vw -5vh 0 white , 75vw -18vh 0 white , 77vw -76vh 0 white , 51vw -30vh 0 white , 48vw -30vh 0 white , 84vw -2vh 0 white , 95vw -61vh 0 white , 5vw -37vh 0 white , 28vw -97vh 0 white , 90vw -90vh 0 white , 22vw -51vh 0 white , 43vw -9vh 0 white , 58vw -98vh 0 white , 60vw -67vh 0 white , 20vw -32vh 0 white , 57vw -14vh 0 white , 20vw -54vh 0 white , 97vw -48vh 0 white , 51vw -18vh 0 white , 35vw -28vh 0 white , 32vw -38vh 0 white , 26vw -68vh 0 white , 80vw -13vh 0 white , 64vw -64vh 0 white , 7vw -13vh 0 white , 90vw -66vh 0 white , 57vw -12vh 0 white , 25vw -21vh 0 white , 100vw -75vh 0 white , 27vw -86vh 0 white , 92vw -59vh 0 white , 31vw -92vh 0 white , 70vw -43vh 0 white , 56vw -99vh 0 white , 1vw -49vh 0 white , 43vw -92vh 0 white , 74vw -13vh 0 white , 43vw -91vh 0 white , 29vw -60vh 0 white , 50vw -73vh 0 white , 45vw -19vh 0 white , 17vw -99vh 0 white , 49vw -58vh 0 white , 52vw -77vh 0 white , 6vw -49vh 0 white , 10vw -30vh 0 white , 92vw -57vh 0 white , 56vw -11vh 0 white , 51vw -21vh 0 white , 11vw -32vh 0 white , 33vw -37vh 0 white , 12vw -87vh 0 white , 22vw -14vh 0 white , 80vw -80vh 0 white , 98vw -63vh 0 white , 29vw -19vh 0 white , 80vw -68vh 0 white , 66vw -54vh 0 white , 20vw -65vh 0 white , 80vw -14vh 0 white , 67vw -23vh 0 white , 84vw -38vh 0 white , 23vw -14vh 0 white , 88vw -67vh 0 white , 2vw -23vh 0 white , 41vw -50vh 0 white , 41vw -29vh 0 white , 17vw -13vh 0 white , 87vw -17vh 0 white , 61vw -98vh 0 white , 21vw -31vh 0 white , 9vw -29vh 0 white , 84vw -42vh 0 white;
+  animation: moveUp 50s linear infinite;
+}
+
+.background-animation .layer3::after {
+  content: "";
+  position: inherit;
+  width: inherit;
+  height: inherit;
+  left: inherit;
+  bottom: 100vh;
+  border-radius: inherit;
+  box-shadow: inherit;
+}
+
+.background-animation .layer4 {
+  position: fixed;
+  z-index: -1;
+  width: 4px;
+  height: 4px;
+  left: 0;
+  bottom: 0;
+  border-radius: 50%;
+  box-shadow: 39vw -45vh 0 white , 34vw -72vh 0 white , 31vw -54vh 0 white , 70vw -94vh 0 white , 11vw -75vh 0 white , 76vw -20vh 0 white , 84vw -89vh 0 white , 12vw -37vh 0 white , 42vw -47vh 0 white , 52vw -2vh 0 white , 37vw -51vh 0 white , 10vw -100vh 0 white , 26vw -61vh 0 white , 89vw -7vh 0 white , 64vw -22vh 0 white , 38vw -31vh 0 white , 35vw -91vh 0 white , 57vw -47vh 0 white , 21vw -36vh 0 white , 36vw -75vh 0 white , 67vw -18vh 0 white , 94vw -14vh 0 white , 6vw -51vh 0 white , 75vw -15vh 0 white , 92vw -47vh 0 white , 96vw -95vh 0 white , 77vw -77vh 0 white , 98vw -63vh 0 white , 12vw -52vh 0 white , 28vw -86vh 0 white , 21vw -26vh 0 white , 63vw -3vh 0 white , 68vw -3vh 0 white , 83vw -40vh 0 white , 72vw -79vh 0 white , 65vw -48vh 0 white , 14vw -68vh 0 white , 22vw -2vh 0 white , 40vw -42vh 0 white , 90vw -59vh 0 white , 77vw -97vh 0 white , 62vw -27vh 0 white , 67vw -7vh 0 white , 15vw -69vh 0 white , 17vw -30vh 0 white , 23vw -38vh 0 white , 42vw -15vh 0 white , 55vw -41vh 0 white , 20vw -92vh 0 white , 43vw -77vh 0 white , 29vw -16vh 0 white , 3vw -15vh 0 white , 8vw -79vh 0 white , 74vw -23vh 0 white , 32vw -7vh 0 white , 34vw -80vh 0 white , 83vw -83vh 0 white , 39vw -44vh 0 white , 85vw -35vh 0 white , 86vw -78vh 0 white , 89vw -69vh 0 white , 10vw -50vh 0 white;
+  animation: moveUp 25s linear infinite;
+}
+
+.background-animation .layer4::after {
+  content: "";
+  position: inherit;
+  width: inherit;
+  height: inherit;
+  left: inherit;
+  bottom: 100vh;
+  border-radius: inherit;
+  box-shadow: inherit;
+}
+
+.background-animation .layer5 {
+  position: fixed;
+  z-index: -1;
+  width: 5px;
+  height: 5px;
+  left: 0;
+  bottom: 0;
+  border-radius: 50%;
+  box-shadow: 5vw -39vh 0 white , 3vw -39vh 0 white , 86vw -53vh 0 white , 98vw -78vh 0 white , 59vw -59vh 0 white , 100vw -43vh 0 white , 60vw -31vh 0 white , 97vw -80vh 0 white , 46vw -84vh 0 white , 77vw -91vh 0 white , 77vw -61vh 0 white , 71vw -9vh 0 white , 78vw -3vh 0 white , 22vw -78vh 0 white , 94vw -88vh 0 white , 42vw -92vh 0 white , 72vw -43vh 0 white , 56vw -75vh 0 white , 80vw -28vh 0 white , 77vw -74vh 0 white , 62vw -14vh 0 white , 78vw -43vh 0 white , 45vw -91vh 0 white , 92vw -64vh 0 white , 7vw -69vh 0 white , 1vw -63vh 0 white , 98vw -70vh 0 white , 52vw -41vh 0 white , 68vw -91vh 0 white , 70vw -24vh 0 white , 1vw -98vh 0 white;
+  animation: moveUp 12s linear infinite;
+}
+
+.background-animation .layer5::after {
+  content: "";
+  position: inherit;
+  width: inherit;
+  height: inherit;
+  left: inherit;
+  bottom: 100vh;
+  border-radius: inherit;
+  box-shadow: inherit;
+}
+
+@keyframes moveUp {
+  to {
+    transform: translateY(100vh);
+  }
+}/*# sourceMappingURL=stars.css.map */
